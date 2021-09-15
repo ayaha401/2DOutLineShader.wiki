@@ -1,1 +1,17 @@
-Welcome to the 2DOutLineShader wiki!
+# 2DOutLineShader
+
+# 概要
+2D用アウトラインシェーダー
+
+# 動作環境
+Unity
+
+# 機能
+アウトライン
+
+# 注意事項
+
+# 更新履歴
+
+## v1.0.0
+* 公開開始
